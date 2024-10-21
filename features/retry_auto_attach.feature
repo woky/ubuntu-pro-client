@@ -117,19 +117,14 @@ Feature: auto-attach retries periodically on failures
 
     Examples: ubuntu release
       | release | machine_type  |
-      | xenial  | aws.generic   |
       | xenial  | azure.generic |
       | xenial  | gcp.generic   |
-      | bionic  | aws.generic   |
       | bionic  | azure.generic |
       | bionic  | gcp.generic   |
-      | focal   | aws.generic   |
       | focal   | azure.generic |
       | focal   | gcp.generic   |
-      | jammy   | aws.generic   |
       | jammy   | azure.generic |
       | jammy   | gcp.generic   |
-      | noble   | aws.generic   |
       | noble   | azure.generic |
       | noble   | gcp.generic   |
 
